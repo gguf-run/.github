@@ -1,3 +1,9 @@
 # Ignore the tool repos — each has its own git
 /finder
 /gguf-run
+.sessions
+sessions/
+node_modules/
+venv/
+.env
+*.apk
