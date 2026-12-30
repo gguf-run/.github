@@ -1,0 +1,55 @@
+{
+  "skills": {
+    "GHW": {
+      "computedHash": "",
+      "skillPath": "GHW/SKILL.md",
+      "source": "agentic-framework-skills/GHW",
+      "sourceType": "github"
+    },
+    "SECv1": {
+      "commit": "fc6e0af0c2c4a7725c5d61a87fe84f93bf734a82",
+      "computedHash": "8e6fa617d9f845fc7a695abd92260b4123f7ce4ac13437c4f137f416ef26645e",
+      "skillPath": "SECv1/SKILL.md",
+      "source": "agentic-framework-skills/SECv1",
+      "sourceType": "github"
+    },
+    "SPECv1": {
+      "commit": "d9c39af7fb27c1d710506bc7f858552d3c9534dc",
+      "computedHash": "6d1806601c62b600b6073595a06ae7cb2a22e0f68f7e24fae3e3eda4993e6e02",
+      "skillPath": "SPECv1/SKILL.md",
+      "source": "agentic-framework-skills/SPECv1",
+      "sourceType": "github"
+    },
+    "hud-setup": {
+      "computedHash": "",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/hud-setup",
+      "sourceType": "github"
+    },
+    "ira-prompting": {
+      "computedHash": "",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/ira-prompting",
+      "sourceType": "github"
+    },
+    "mission-script": {
+      "computedHash": "",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/mission-script",
+      "sourceType": "github"
+    },
+    "org-geometry": {
+      "computedHash": "",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/org-geometry",
+      "sourceType": "github"
+    },
+    "pit-stop-audit": {
+      "computedHash": "",
+      "skillPath": "SKILL.md",
+      "source": "VibeLeading/pit-stop-audit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
