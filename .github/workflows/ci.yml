@@ -6,21 +6,23 @@ on:
   pull_request:
     branches: [main, development]
 
-jobs:
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      # TODO: Add setup step for your language/runtime
-      # TODO: Add lint step (e.g., ruff check .)
-      - name: Lint (placeholder)
-        run: echo "Replace with your linter command"
+permissions:
+  contents: read
 
-  test:
+jobs:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # TODO: Add setup step for your language/runtime
-      # TODO: Add test step (e.g., pytest -v)
-      - name: Test (placeholder)
-        run: echo "Replace with your test command"
+
+      - name: Validate JSON config
+        run: |
+          python3 -m json.tool opencode.json > /dev/null
+          python3 -m json.tool skills-lock.json > /dev/null
+
+      - name: Validate workflow YAML
+        run: |
+          for f in .github/workflows/*.yml; do
+            echo "Checking $f"
+            yq eval '.' "$f" > /dev/null
+          done
